@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SET E – JavaScript Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>SET E – JavaScript Tasks</h1>
+
+  <!-- TASKS START -->
+  <div class="task" id="task1">
+    <h3>1. Reverse a String</h3>
+    <p class="desc">Enter text and see it reversed instantly.</p>
+    <input type="text" id="reverseInput" />
+    <button onclick="reverseString()">Reverse</button>
+    <p id="reverseResult"></p>
+  </div>
+
+  <div class="task" id="task2">
+    <h3>2. Extract 3rd and 4th Characters</h3>
+    <p class="desc">Type a word and get the 3rd and 4th letters.</p>
+    <input type="text" id="extractInput" />
+    <button onclick="extractChars()">Extract</button>
+    <p id="extractResult"></p>
+  </div>
+
+  <div class="task" id="task3">
+    <h3>3. Find Longest Word</h3>
+    <p class="desc">Paste a sentence and discover the longest word inside it.</p>
+    <input type="text" id="longestInput" />
+    <button onclick="findLongestWord()">Find</button>
+    <p id="longestResult"></p>
+  </div>
+
+  <div class="task" id="task4">
+    <h3>4. Convert to Lowercase</h3>
+    <p class="desc">Transform your text into lowercase letters.</p>
+    <input type="text" id="lowerInput" />
+    <button onclick="toLower()">Convert</button>
+    <p id="lowerResult"></p>
+  </div>
+
+  <div class="task" id="task5">
+    <h3>5. Convert to Uppercase</h3>
+    <p class="desc">Transform your text into uppercase letters.</p>
+    <input type="text" id="upperInput" />
+    <button onclick="toUpper()">Convert</button>
+    <p id="upperResult"></p>
+  </div>
+
+  <div class="task" id="task6">
+    <h3>6. Count Words + Special Symbols</h3>
+    <p class="desc">Count how many words and special symbols are in your text.</p>
+    <input type="text" id="countInput" />
+    <button onclick="countWordsSymbols()">Count</button>
+    <p id="countResult"></p>
+  </div>
+
+  <div class="task" id="task7">
+    <h3>7. Create Array of Numbers</h3>
+    <p class="desc">Generate a sample array of numbers.</p>
+    <button onclick="createArray()">Create</button>
+    <p id="arrayResult"></p>
+  </div>
+
+  <div class="task" id="task8">
+    <h3>8. Display Third Element</h3>
+    <p class="desc">Show the 3rd element from the array.</p>
+    <button onclick="showThird()">Show</button>
+    <p id="thirdResult"></p>
+  </div>
+
+  <div class="task" id="task9">
+    <h3>9. Find Last Element (Popup)</h3>
+    <p class="desc">Display the last element of the array in a popup alert.</p>
+    <button onclick="showLast()">Show</button>
+  </div>
+
+  <div class="task" id="task10">
+    <h3>10. Find 10th Character (Popup)</h3>
+    <p class="desc">Enter a string and see the 10th character in a popup.</p>
+    <button onclick="showTenth()">Show</button>
+  </div>
+
+  <div class="task" id="task11">
+    <h3>11. Double Elements with map()</h3>
+    <p class="desc">Use map() to double each element in the array.</p>
+    <button onclick="doubleArray()">Double</button>
+    <p id="mapResult"></p>
+  </div>
+
+  <div class="task" id="task12">
+    <h3>12. Splice: Delete Elements</h3>
+    <p class="desc">Remove elements from an array using splice().</p>
+    <button onclick="spliceDelete()">Delete</button>
+    <p id="spliceResult"></p>
+  </div>
+
+  <div class="task" id="task13">
+    <h3>13. Arithmetic Operation</h3>
+    <p class="desc">Perform add, subtract, multiply, or divide based on your choice.</p>
+    <input type="number" id="num1" />
+    <input type="number" id="num2" />
+    <select id="operation">
+      <option value="add">Add</option>
+      <option value="sub">Subtract</option>
+      <option value="mul">Multiply</option>
+      <option value="div">Divide</option>
+    </select>
+    <button onclick="calculate()">Calculate</button>
+    <p id="calcResult"></p>
+  </div>
+
+  <div class="task" id="task14">
+    <h3>14. Add Two Numbers</h3>
+    <p class="desc">Enter two numbers and see their sum.</p>
+    <input type="number" id="add1" />
+    <input type="number" id="add2" />
+    <button onclick="addNumbers()">Add</button>
+    <p id="addResult"></p>
+  </div>
+
+  <div class="task" id="task15">
+    <h3>15. Multiply Two Numbers</h3>
+    <p class="desc">Enter two numbers and see their product.</p>
+    <input type="number" id="mul1" />
+    <input type="number" id="mul2" />
+    <button onclick="multiplyNumbers()">Multiply</button>
+    <p id="mulResult"></p>
+  </div>
+
+  <div class="task" id="task16">
+    <h3>16. Divide Two Numbers</h3>
+    <p class="desc">Enter two numbers and see the division result.</p>
+    <input type="number" id="div1" />
+    <input type="number" id="div2" />
+    <button onclick="divideNumbers()">Divide</button>
+    <p id="divResult"></p>
+  </div>
+
+  <div class="task" id="task17">
+    <h3>17. Check Even/Odd</h3>
+    <p class="desc">Enter a number and check if it is even or odd.</p>
+    <input type="number" id="evenInput" />
+    <button onclick="checkEvenOdd()">Check</button>
+    <p id="evenResult"></p>
+  </div>
+
+  <div class="task" id="task18">
+    <h3>18. Display Form Data</h3>
+    <p class="desc">Fill out the form and display the entered data clearly.</p>
+    <form id="formData">
+      <input type="text" name="name" placeholder="Name" />
+      <input type="text" name="email" placeholder="Email" />
+      <input type="text" name="age" placeholder="Age" />
+      <button type="button" onclick="displayFormData()">Display</button>
+    </form>
+    <p id="formResult"></p>
+  </div>
+
+  <div class="task" id="task19">
+    <h3>19. Count Filled Fields</h3>
+    <p class="desc">Count how many fields in the form are filled.</p>
+    <button onclick="countFields()">Count</button>
+    <p id="fieldCount"></p>
+  </div>
+
+  <div class="task" id="task20">
+    <h3>20. Create Person Object</h3>
+    <p class="desc">Create a person object and display its properties.</p>
+    <button onclick="createPerson()">Create</button>
+    <p id="personResult"></p>
+  </div>
+  <!-- TASKS END -->
+
+  <script src="script.js"></script>
+</body>
+</html>
